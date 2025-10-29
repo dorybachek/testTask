@@ -1,0 +1,68 @@
+.wrap {
+  padding: 16px;
+}
+.heading {
+  margin-top: 0;
+}
+.info {
+  padding: 10px;
+  background: #f6f6f6;
+  border-radius: 6px;
+}
+.error {
+  padding: 10px;
+  background: #fde7e9;
+  color: #b00020;
+  border-radius: 6px;
+}
+.card {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #1a1a1a;
+  background: #1a1a1a;
+  color: #fff;
+  cursor: pointer;
+}
+.kvList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kvItem {
+  display: flex;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.k {
+  min-width: 120px;
+  color: #555;
+}
+.v {
+  color: #111;
+  word-break: break-word;
+}
+.link {
+  color: #666;
+  text-decoration: none;
+}
+.link:hover,
+.link:active,
+.link:visited {
+  color: #666;
+}
+.link:hover {
+  text-decoration: underline;
+}
